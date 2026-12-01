@@ -47,7 +47,6 @@ table { border-collapse: collapse; width: 100%; }
 th, td { border: 1px solid #2f5d3a; padding: 8px; text-align: left; }
 th { background-color: #2f5d3a; color: white; }
 
-/* Cards dos personagens: grade que se ajusta à tela */
 .grade {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
